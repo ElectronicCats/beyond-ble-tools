@@ -1,3 +1,21 @@
 /cpe_patch_compiler/build
 /cpe_patch_compiler/cpe_patch.h
+/cpe_patch_test/*.o
+/cpe_patch_test/*.out
+/cpe_patch_test/*.hex
+/cpe_patch_test/cpe_patch.h
 *.sla
+
+# CatSniffer app build outputs
+catsniffer/*/build/
+
+# Local junk
+.DS_Store
+__pycache__/
+*.pyc
+
+# Audio captures, clips and debug dumps from radio tests
+*.wav
+*.s8
+*.clip.bin
+catsniffer/walkie/rx_dbg.tsv
